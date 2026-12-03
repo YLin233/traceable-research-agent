@@ -1,0 +1,12 @@
+{
+  "FAST_LLM": "deepseek:deepseek-flash",
+  "SMART_LLM": "deepseek:deepseek-flash",
+  "STRATEGIC_LLM": "deepseek:deepseek-flash",
+  "CONTEXT_FILTER": "keyword",
+  "SOURCE_POLICY": "enforce",
+  "SOURCE_POLICY_ENGINE": "v1",
+  "SOURCE_POLICY_PROFILE": "general",
+  "SOURCE_BLOCKED_URL_PREFIXES": [],
+  "EMBEDDING": null,
+  "LLM_KWARGS": {"extra_body": {"thinking": {"type": "disabled"}}}
+}
