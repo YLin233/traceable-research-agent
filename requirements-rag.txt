@@ -2,5 +2,5 @@
 # GPU wheel: pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
 torch==2.8.0
 transformers==4.51.3
-sentencepiece==0.2.0
+sentencepiece==0.2.3
 qdrant-client==1.15.1
